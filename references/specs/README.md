@@ -13,4 +13,4 @@ These files are unchanged raw-text copies fetched from the canonical `id3.org` `
 | `id3v2-accessibility-1.0.txt` | https://id3.org/Developer%20Information | ATXT addendum |
 | `id3v2-00.txt` | https://id3.org/id3v2-00 | obsolete v2.2.0, historical reference only |
 
-The ID3 documents permit copying and distribution with a reference to the original, but prohibit modifying the document and reissuing it as the original. Keep these files verbatim.
+The ID3 documents permit copying and distribution with a reference to the original, but prohibit modifying the document and reissuing it as the original. Keep these files verbatim. See `../../NOTICE.md` for original copyright notices and licensing scope.

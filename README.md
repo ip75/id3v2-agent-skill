@@ -62,3 +62,9 @@ This repository covers the **format** only. Tool invocation and file safety for 
 ## Spec copies
 
 Files in `references/specs/` are unchanged raw texts fetched from the canonical `?action=raw` endpoints on 2026-11-28. Do not edit them. The canonical page URLs remain the citation targets; the local files are for offline reading and exact wording.
+
+## License
+
+Original material in this repository is licensed under **BSD-3-Clause**; see `LICENSE`.
+
+The verbatim ID3 specification copies under `references/specs/` are excluded and remain under their original terms; see `NOTICE.md`.
