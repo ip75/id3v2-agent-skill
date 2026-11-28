@@ -18,13 +18,13 @@ Recommended GitHub repository name: **`id3v2-agent-skill`**.
 Clone into your agent skills directory:
 
 ```bash
-git clone https://github.com/<owner>/id3v2-agent-skill.git ~/.agents/skills/id3v2
+git clone https://github.com/ip75/id3v2-agent-skill.git ~/.agents/skills/id3v2
 ```
 
 On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<owner>/id3v2-agent-skill.git "$HOME\.agents\skills\id3v2"
+git clone https://github.com/ip75/id3v2-agent-skill.git "$HOME\.agents\skills\id3v2"
 ```
 
 The directory name must remain `id3v2` because the skill frontmatter uses that name.
